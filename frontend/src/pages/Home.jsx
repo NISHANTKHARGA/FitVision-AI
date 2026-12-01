@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import {
   ArrowRight, Sparkles, Ruler, ScanEye, ShieldCheck, Upload, Wand2, BadgeCheck,
-  SlidersHorizontal, ChevronRight, Cpu,
+  SlidersHorizontal,
 } from 'lucide-react';
 
 function SampleStrip() {
@@ -164,16 +164,6 @@ export default function Home() {
           ))}
         </div>
 
-        <div className="mt-12 flex flex-col items-start justify-between gap-6 rounded-2xl bg-ink p-6 text-paper sm:flex-row sm:items-center sm:p-8">
-          <div>
-            <p className="flex items-center gap-2 text-[0.7rem] font-bold uppercase tracking-[0.2em] text-[#E8C9BC]"><Cpu size={12} /> Runs on your hardware</p>
-            <h3 className="mt-2 font-display text-2xl font-medium leading-snug">RTX 4060 · 8 GB VRAM · ≈ 5–10 minutes per render</h3>
-            <p className="mt-1 max-w-xl text-sm leading-6 text-[#B9B3A5]">FASHN VTON v1.5 in bfloat16, 20–50 sampling steps, no internet required after download. First run downloads ~2 GB of weights.</p>
-          </div>
-          <Link to="/studio" className="btn-primary shrink-0 !bg-paper !text-ink hover:!bg-accent-soft">
-            Open the Studio <ChevronRight size={18} />
-          </Link>
-        </div>
       </section>
 
       {/* --------------------------- TRUST STRIP --------------------------- */}
